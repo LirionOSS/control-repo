@@ -11,6 +11,8 @@
 
 ## Remarks for this fork
 
+***The home for this repository is [at Codeberg](https://codeberg.org/Lirion/control-repo-template).*** If you see this anywhere else, it is a fork. Proceed to Codeberg.
+
 This is a fork of the public control repo template.
 
 With it, you get the authors' adjustments for:
