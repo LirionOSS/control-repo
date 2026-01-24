@@ -1,11 +1,29 @@
 # A Puppet Control Repository
 
+* [Remarks for this fork](#remarks-for-this-fork)
 * [What You Get From This control\-repo](#what-you-get-from-this-control-repo)
 * [Copy This Repo Into Your Own Git Server](#copy-this-repo-into-your-own-git-server)
   * [GitLab](#gitlab)
   * [Bitbucket/Stash](#bitbucketstash)
   * [Github](#github)
 * [Code Manager Setup](#code-manager-setup)
+
+
+## Remarks for this fork
+
+This is a fork of the public control repo template.
+
+With it, you get the authors' adjustments for:
+
+* an adjusted config\_version output (the version a Puppet agent displays when being run), tailored
+  to be more verbose about the environment's latest commit's ID, author, and message
+* an onboarding PP basically enabling you to onboard a node with a fitting certificate and the
+  proper target server (CSR attributes, however, are an unimplemented TODO, but we have at least SANs),
+  accompanied by a script making executions quicker
+
+The following texts are all left as acquired from the original repository. Bear in mind that there is
+another folder, `/onboarding`, for the onboarding scripts, and that `/scripts` now has two additional
+files. That's pretty much all of it.
 
 
 ## What You Get From This control-repo
