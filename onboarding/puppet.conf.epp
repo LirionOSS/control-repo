@@ -10,14 +10,16 @@
 # first run.
 -%>
 <%
+# The server you intend to use. REQUIRED SETTING.
+$my_server = 'puppet.example.com'
 # If you want to determine the certname manually, do it here.
-# If this remains undefined or empty, facts.networking.fqdn will be used.
+# If this remains undefined or empty, facts.networking.fqdn will be used
+# (so default if unset: FQDN).
 $my_certname = ''
 # This should be a comma separated list of values - it's the same in
 # puppet.conf. puppet.conf will not bear the directive if this is empty.
+# (If left empty, NO SANs will be added to the certificate even later on.)
 $my_dns_alt_names = ''
-# The server you intend to use. Has to be set.
-$my_server = 'puppet.example.com'
 -%>
 # vim:syntax=dosini
 # File manually created with Puppet.
