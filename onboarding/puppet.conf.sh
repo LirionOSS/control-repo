@@ -58,6 +58,10 @@ if [ "$EREMOTE" -gt 0 ]; then
 		;;
 	esac
 else
+	printf '\033[3mCopying files:\033[0m\n'
 	cp -vp "${MYDIR}/puppet.conf.epp" "/tmp/" || exit 102
+	printf '\033[3mExecuting "puppet apply" for initial onboarding configuration:\033[0m\n'
 	/usr/bin/sudo puppet apply -t "${MYDIR}/puppet.conf.pp" || exit 103
+	printf '\033[3mRunning "puppet agent" once to onboard system:\033[0m\n'
+	/usr/bin/sudo puppet agent -t
 fi
